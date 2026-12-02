@@ -47,7 +47,38 @@
         "label": "Eyebrow Text",
         "value": "",
         "valueType": "string"
-      }
+      },
+      {
+        "component": "text",
+        "name": "Description",
+        "value": "",
+        "label": "Description",
+        "valueType": "string"
+      },
+      {
+      "component": "text",
+      "name": "primaryCtaLabel",
+      "label": "Primary CTA Text",
+      "valueType": "string"
+    },
+    {
+      "component": "text",
+      "name": "primaryCtaLink",
+      "label": "Primary CTA Link",
+      "valueType": "string"
+    },
+    {
+      "component": "text",
+      "name": "secondaryCtaLabel",
+      "label": "Secondary CTA Text",
+      "valueType": "string"
+    },
+    {
+      "component": "text",
+      "name": "secondaryCtaLink",
+      "label": "Secondary CTA Link",
+      "valueType": "string"
+    }
       ]
     }
   ],
