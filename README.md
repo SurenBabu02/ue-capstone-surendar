@@ -2,8 +2,8 @@
 Your project's description...
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
-- Live: https://main--{repo}--{owner}.aem.live/
+- Preview: https://main--ue-capstone-surendar--SurenBabu02.aem.page/
+- Live: https://main--ue-capstone-surendar--SurenBabu02.aem.live/
 
 ## Documentation
 
