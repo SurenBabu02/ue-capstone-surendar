@@ -40,7 +40,14 @@
           "value": "",
           "label": "Text",
           "valueType": "string"
-        }
+        },
+      {
+        "component": "text",
+        "name": "eyebrow",
+        "label": "Eyebrow Text",
+        "value": "",
+        "valueType": "string"
+      }
       ]
     }
   ],
