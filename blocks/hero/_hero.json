@@ -35,19 +35,19 @@
           "value": ""
         },
         {
-          "component": "richtext",
-          "name": "text",
-          "value": "",
-          "label": "Text",
-          "valueType": "string"
-        },
-      {
         "component": "text",
         "name": "eyebrow",
         "label": "Eyebrow Text",
         "value": "",
         "valueType": "string"
       },
+        {
+          "component": "richtext",
+          "name": "text",
+          "value": "",
+          "label": "Text",
+          "valueType": "string"
+        },
       {
         "component": "text",
         "name": "Description",
