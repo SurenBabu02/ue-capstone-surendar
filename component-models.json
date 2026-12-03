@@ -136,6 +136,18 @@
           {
             "name": "Highlight",
             "value": "highlight"
+          },
+          {
+            "name": "Orange Background",
+            "value": "orange-bg"
+          },
+          {
+            "name": "Gray Background",
+            "value": "gray-bg"
+          },
+          {
+            "name": "Region Intro",
+            "value": "region-intro"
           }
         ]
       }

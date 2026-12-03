@@ -323,3 +323,17 @@ main .section.highlight {
   margin: 0;
   padding: 40px 0;
 }
+
+/* Orange Background */
+main .section.orange-bg {
+  background-color: #ea9943;
+  margin: 0;
+  padding: 80px 0;
+}
+ 
+/* Gray Background */
+main .section.gray-bg {
+  background-color: #f5f53a;
+  margin: 0;
+  padding: 80px 0;
+}
