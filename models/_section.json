@@ -74,6 +74,7 @@
         "text",
         "image",
         "button",
+        "cta-button",
         "title",
         "hero",
         "cards",

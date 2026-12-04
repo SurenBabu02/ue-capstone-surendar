@@ -1,0 +1,56 @@
+.cta-button a:any-link {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  margin: 12px 0;
+  border: 2px solid var(--text-color);
+  border-radius: 2.4em;
+  padding: 0.5em 1.2em;
+  background-color: var(--text-color);
+  color: var(--background-color);
+  font-weight: 500;
+  line-height: 1.25;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.cta-button a:any-link:hover,
+.cta-button a:any-link:focus-visible {
+  border-color: var(--dark-color);
+  background-color: var(--dark-color);
+}
+
+.cta-button.orange a:any-link {
+  border-color: #c8561e;
+  background-color: #c8561e;
+}
+
+.cta-button.orange a:any-link:hover,
+.cta-button.orange a:any-link:focus-visible {
+  border-color: #a94216;
+  background-color: #a94216;
+}
+
+.cta-button.dark-green a:any-link {
+  border-color: #1f3d2f;
+  background-color: #1f3d2f;
+}
+
+.cta-button.dark-green a:any-link:hover,
+.cta-button.dark-green a:any-link:focus-visible {
+  border-color: #2e5944;
+  background-color: #2e5944;
+}
+
+.cta-button.outline a:any-link {
+  border-color: currentcolor;
+  background-color: transparent;
+  color: var(--text-color);
+}
+
+.cta-button.outline a:any-link:hover,
+.cta-button.outline a:any-link:focus-visible {
+  background-color: var(--light-color);
+}
