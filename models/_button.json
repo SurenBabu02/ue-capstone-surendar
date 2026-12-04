@@ -50,6 +50,14 @@
             {
               "name": "secondary",
               "value": "secondary"
+            },
+            {
+              "name": "Orange",
+              "value": "orange"
+            },
+            {
+              "name": "Outline",
+              "value": "outline"
             }
           ]
         }

@@ -251,6 +251,61 @@ button.button.secondary:disabled:focus-visible {
   color: var(--dark-color);
 }
 
+/* orange button */
+a.button.orange,
+button.button.orange {
+  border-color: #c8561e;
+  background-color: #c8561e;
+  color: var(--background-color);
+}
+
+a.button.orange:hover,
+a.button.orange:focus-visible,
+button.button.orange:hover,
+button.button.orange:focus-visible {
+  border-color: #a94216;
+  background-color: #a94216;
+}
+
+a.button.orange[aria-disabled="true"],
+a.button.orange[aria-disabled="true"]:hover,
+a.button.orange[aria-disabled="true"]:focus-visible,
+button.button.orange:disabled,
+button.button.orange:disabled:hover,
+button.button.orange:disabled:focus-visible {
+  background-color: var(--light-color);
+  border-color: var(--light-color);
+  color: var(--dark-color);
+}
+
+/* outlined button */
+a.button.outline,
+button.button.outline {
+  border-color: var(--text-color);
+  background-color: transparent;
+  color: var(--text-color);
+}
+
+a.button.outline:hover,
+a.button.outline:focus-visible,
+button.button.outline:hover,
+button.button.outline:focus-visible {
+  border-color: var(--dark-color);
+  background-color: var(--light-color);
+  color: var(--dark-color);
+}
+
+a.button.outline[aria-disabled="true"],
+a.button.outline[aria-disabled="true"]:hover,
+a.button.outline[aria-disabled="true"]:focus-visible,
+button.button.outline:disabled,
+button.button.outline:disabled:hover,
+button.button.outline:disabled:focus-visible {
+  background-color: var(--light-color);
+  border-color: var(--light-color);
+  color: var(--dark-color);
+}
+
 /* high-impact call-to-action */
 a.button.accent,
 button.button.accent {
