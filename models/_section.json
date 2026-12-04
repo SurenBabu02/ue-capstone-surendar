@@ -33,6 +33,34 @@
             {
               "name": "Highlight",
               "value": "highlight"
+            },
+            {
+              "name": "Orange Background",
+              "value": "orange-bg"
+            },
+            {
+              "name": "Gray Background",
+              "value": "gray-bg"
+            },
+            {
+              "name": "Region Intro",
+              "value": "region-intro"
+            },
+            {
+              "name": "Cream Background",
+              "value": "cream-bg"
+            },
+            {
+              "name": "Sage Background",
+              "value": "sage-bg"
+            },
+            {
+              "name": "Dark Green Background",
+              "value": "dark-green-bg"
+            },
+            {
+              "name": "Peach Callout",
+              "value": "peach-bg"
             }
           ]
         }
