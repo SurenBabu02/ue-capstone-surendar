@@ -454,6 +454,35 @@ main .section.peach-bg h2 {
   color: var(--tv-dark-green);
 }
 
+/* Region heading row: eyebrow on top, title left, "View All" right */
+main .section.sage-bg .default-content-wrapper,
+main .section.region-intro .default-content-wrapper {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  column-gap: 16px;
+}
+
+main .section.sage-bg .default-content-wrapper > p:first-child,
+main .section.region-intro .default-content-wrapper > p:first-child {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: var(--body-font-size-xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+main .section.sage-bg .default-content-wrapper > h1,
+main .section.sage-bg .default-content-wrapper > h2,
+main .section.region-intro .default-content-wrapper > h1,
+main .section.region-intro .default-content-wrapper > h2 {
+  margin: 0;
+}
+
+main .section.sage-bg .default-content-wrapper > p:last-child,
+main .section.region-intro .default-content-wrapper > p:last-child {
+  margin: 0 0 6px;
+}
 /* "View All" links in region sections */
 main .section.sage-bg .default-content-wrapper a:any-link,
 main .section.region-intro .default-content-wrapper a:any-link {
