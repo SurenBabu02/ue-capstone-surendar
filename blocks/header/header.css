@@ -270,3 +270,17 @@ header nav .nav-sections ul > li > ul > li {
 header nav .nav-tools {
   grid-area: tools;
 }
+
+header nav .nav-tools .cta-button a:any-link {
+  margin: 0;
+  padding: 8px 14px;
+  font-size: var(--body-font-size-xs);
+  line-height: 1.2;
+}
+
+@media (width >= 600px) {
+  header nav .nav-tools .cta-button a:any-link {
+    padding: 0.5em 1.2em;
+    font-size: var(--body-font-size-s);
+  }
+}

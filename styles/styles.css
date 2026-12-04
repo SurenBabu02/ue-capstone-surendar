@@ -352,7 +352,11 @@ main img {
 
 /* sections */
 main > .section {
-  margin: 40px 0;
+  margin: 24px 0;
+}
+
+main > .section.hero-container {
+  margin-bottom: 0;
 }
 
 main > .section > div {

@@ -9,7 +9,9 @@
 
 .cards > ul > li {
   border: 1px solid #dadada;
+  border-radius: 12px;
   background-color: var(--background-color);
+  overflow: hidden;
 }
 
 .cards .cards-card-body {
