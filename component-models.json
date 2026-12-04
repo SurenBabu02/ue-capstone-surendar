@@ -301,19 +301,7 @@
         "value": "",
         "label": "Description",
         "valueType": "string"
-      },
-        {
-          "component": "richtext",
-          "name": "primaryCta",
-          "label": "Primary CTA",
-          "valueType": "string"
-        },
-        {
-          "component": "richtext",
-          "name": "secondaryCta",
-          "label": "Secondary CTA",
-          "valueType": "string"
-        }
+      }
     ]
   }
 ]
