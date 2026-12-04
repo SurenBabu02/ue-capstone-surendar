@@ -169,6 +169,7 @@
             "name": "Dark Green Background",
             "value": "dark-green-bg"
           },
+            { "name": "Black Background", "value": "black-bg" },
           {
             "name": "Peach Callout",
             "value": "peach-bg"

@@ -442,6 +442,38 @@ main .section.dark-green-bg a:any-link {
   color: var(--background-color);
 }
 
+/* Black Background */
+main .section.black-bg {
+  background-color: #000;
+  color: #fff;
+  margin: 0;
+  padding: 48px 0;
+}
+
+main .section.black-bg h1,
+main .section.black-bg h2,
+main .section.black-bg h3,
+main .section.black-bg a:any-link {
+  color: #fff;
+}
+
+main .section.black-bg a.button.primary:any-link {
+  border-color: var(--tv-accent);
+  background-color: var(--tv-accent);
+  color: #fff;
+}
+
+main .section.black-bg a.button.secondary:any-link {
+  border-color: #fff;
+  background-color: transparent;
+  color: #fff;
+}
+
+@media (width >= 900px) {
+  main .section.black-bg {
+    padding: 72px 0;
+  }
+}
 /* Peach Callout (editorial / planning) */
 main .section.peach-bg {
   background-color: var(--tv-peach);
