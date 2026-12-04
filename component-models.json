@@ -301,6 +301,60 @@
         "value": "",
         "label": "Description",
         "valueType": "string"
+      },
+       {
+        "component": "text",
+        "name": "buttonOneLabel",
+        "value": "",
+        "label": "Button One Label",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "buttonOneLink",
+        "value": "",
+        "label": "Button One Link",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "buttonTwoLabel",
+        "value": "",
+        "label": "Button Two Label",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "buttonTwoLink",
+        "value": "",
+        "label": "Button Two Link",
+        "valueType": "string"
+      },
+      {
+        "component": "select",
+        "name": "buttonOneStyle",
+        "value": "orange",
+        "label": "Button One Style",
+        "valueType": "string",
+        "options": [
+          { "name": "Orange", "value": "orange" },
+          { "name": "Outline", "value": "outline" },
+          { "name": "Dark Green", "value": "dark-green" },
+          { "name": "White", "value": "white" }
+        ]
+      },
+      {
+        "component": "select",
+        "name": "buttonTwoStyle",
+        "value": "outline",
+        "label": "Button Two Style",
+        "valueType": "string",
+        "options": [
+          { "name": "Orange", "value": "orange" },
+          { "name": "Outline", "value": "outline" },
+          { "name": "Dark Green", "value": "dark-green" },
+          { "name": "White", "value": "white" }
+        ]
       }
     ]
   }

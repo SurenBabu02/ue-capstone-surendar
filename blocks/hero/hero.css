@@ -30,6 +30,75 @@
   height: 100%;
 }
 
+.hero .hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  max-width: 1200px;
+  margin: 16px auto 0;
+}
+
+.hero .hero-buttons a.button:any-link {
+  gap: 8px;
+  font-size: var(--body-font-size-s);
+  text-decoration: none;
+}
+
+.hero .hero-buttons a.button.hero-button-primary:any-link::after {
+  content: '\2192';
+}
+
+.hero .hero-buttons a.button.hero-button-secondary:any-link::before {
+  content: '\25B6';
+  font-size: 0.7em;
+}
+
+.hero .hero-buttons a.button.orange:any-link {
+  border-color: #c8561e;
+  background-color: #c8561e;
+  color: #fff;
+}
+
+.hero .hero-buttons a.button.orange:any-link:hover,
+.hero .hero-buttons a.button.orange:any-link:focus-visible {
+  border-color: #a94216;
+  background-color: #a94216;
+}
+
+.hero .hero-buttons a.button.outline:any-link {
+  border-color: #fff;
+  background-color: rgb(0 0 0 / 20%);
+  color: #fff;
+}
+
+.hero .hero-buttons a.button.outline:any-link:hover,
+.hero .hero-buttons a.button.outline:any-link:focus-visible {
+  background-color: #fff;
+  color: #1f3d2f;
+}
+
+.hero .hero-buttons a.button.dark-green:any-link {
+  border-color: #1f3d2f;
+  background-color: #1f3d2f;
+  color: #fff;
+}
+
+.hero .hero-buttons a.button.dark-green:any-link:hover,
+.hero .hero-buttons a.button.dark-green:any-link:focus-visible {
+  border-color: #162c21;
+  background-color: #162c21;
+}
+
+.hero .hero-buttons a.button.white:any-link {
+  border-color: #fff;
+  background-color: #fff;
+  color: #1f3d2f;
+}
+
+.hero .hero-buttons a.button.white:any-link:hover,
+.hero .hero-buttons a.button.white:any-link:focus-visible {
+  background-color: rgb(255 255 255 / 85%);
+}
 @media (width >= 900px) {
   .hero {
     padding: 40px 32px;
