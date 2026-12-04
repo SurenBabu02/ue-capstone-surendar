@@ -25,3 +25,22 @@
   aspect-ratio: 4 / 3;
   object-fit: cover;
 }
+
+.cards .cards-card-body a:any-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #c8561e;
+  font-size: var(--body-font-size-s);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cards .cards-card-body a:any-link::after {
+  content: '\2192';
+}
+
+.cards .cards-card-body a:any-link:hover,
+.cards .cards-card-body a:any-link:focus-visible {
+  text-decoration: underline;
+}

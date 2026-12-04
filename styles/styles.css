@@ -450,6 +450,84 @@ main .section.peach-bg h2 {
   color: var(--tv-dark-green);
 }
 
+/* "View All" links in region sections */
+main .section.sage-bg .default-content-wrapper a:any-link,
+main .section.region-intro .default-content-wrapper a:any-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--tv-accent);
+  font-size: var(--body-font-size-s);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+main .section.sage-bg .default-content-wrapper a:any-link::after,
+main .section.region-intro .default-content-wrapper a:any-link::after {
+  content: '\2192';
+}
+
+main .section.sage-bg .default-content-wrapper a:any-link:hover,
+main .section.region-intro .default-content-wrapper a:any-link:hover {
+  text-decoration: underline;
+}
+/* Buttons follow the section style: Primary = filled, Secondary = outlined */
+main .section.cream-bg a.button.primary:any-link,
+main .section.sage-bg a.button.primary:any-link,
+main .section.region-intro a.button.primary:any-link,
+main .section.dark-green-bg a.button.primary:any-link {
+  border-color: var(--tv-accent);
+  background-color: var(--tv-accent);
+  color: #fff;
+}
+
+main .section.cream-bg a.button.primary:any-link:hover,
+main .section.sage-bg a.button.primary:any-link:hover,
+main .section.region-intro a.button.primary:any-link:hover,
+main .section.dark-green-bg a.button.primary:any-link:hover {
+  border-color: #a94216;
+  background-color: #a94216;
+}
+
+main .section.peach-bg a.button.primary:any-link {
+  border-color: var(--tv-dark-green);
+  background-color: var(--tv-dark-green);
+  color: #fff;
+}
+
+main .section.peach-bg a.button.primary:any-link:hover {
+  border-color: #162c21;
+  background-color: #162c21;
+}
+
+main .section.cream-bg a.button.secondary:any-link,
+main .section.sage-bg a.button.secondary:any-link,
+main .section.region-intro a.button.secondary:any-link,
+main .section.peach-bg a.button.secondary:any-link {
+  border-color: var(--tv-dark-green);
+  background-color: transparent;
+  color: var(--tv-dark-green);
+}
+
+main .section.cream-bg a.button.secondary:any-link:hover,
+main .section.sage-bg a.button.secondary:any-link:hover,
+main .section.region-intro a.button.secondary:any-link:hover,
+main .section.peach-bg a.button.secondary:any-link:hover {
+  background-color: var(--tv-dark-green);
+  color: #fff;
+}
+
+main .section.dark-green-bg a.button.secondary:any-link {
+  border-color: #fff;
+  background-color: transparent;
+  color: #fff;
+}
+
+main .section.dark-green-bg a.button.secondary:any-link:hover {
+  background-color: #fff;
+  color: var(--tv-dark-green);
+}
+
 @media (width >= 900px) {
   main .section.cream-bg,
   main .section.sage-bg,
