@@ -606,8 +606,8 @@ main .section.dark-green-bg a.button.secondary:any-link:hover {
   }
 }
 
-/* Consecutive buttons in default content sit side by side on desktop */
-@media (width >= 900px) {
+/* Consecutive buttons in default content sit side by side on tablet and desktop */
+@media (width >= 600px) {
   main .section .default-content-wrapper p.button-wrapper {
     display: inline-block;
     margin-right: 12px;
