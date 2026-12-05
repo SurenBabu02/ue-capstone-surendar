@@ -605,3 +605,12 @@ main .section.dark-green-bg a.button.secondary:any-link:hover {
     padding: 48px 0;
   }
 }
+
+/* Consecutive buttons in default content sit side by side on desktop */
+@media (width >= 900px) {
+  main .section .default-content-wrapper p.button-wrapper {
+    display: inline-block;
+    margin-right: 12px;
+    vertical-align: top;
+  }
+}
