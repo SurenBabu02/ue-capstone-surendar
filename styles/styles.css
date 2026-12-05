@@ -380,21 +380,21 @@ main .section.light,
 main .section.highlight {
   background-color: var(--light-color);
   margin: 0;
-  padding: 40px 0;
+  padding: 24px 0;
 }
 
 /* Orange Background */
 main .section.orange-bg {
   background-color: #ea9943;
   margin: 0;
-  padding: 80px 0;
+  padding: 32px 0;
 }
  
 /* Gray Background */
 main .section.gray-bg {
   background-color: #f5f53a;
   margin: 0;
-  padding: 80px 0;
+  padding: 32px 0;
 }
 
 /* TravelVista palette */
@@ -410,7 +410,7 @@ main .section.gray-bg {
 main .section.cream-bg {
   background-color: var(--tv-cream);
   margin: 0;
-  padding: 40px 0;
+  padding: 24px 0;
 }
 
 /* Sage Background (region cards sections) */
@@ -418,7 +418,7 @@ main .section.sage-bg,
 main .section.region-intro {
   background-color: var(--tv-sage);
   margin: 0;
-  padding: 32px 0;
+  padding: 24px 0;
 }
 
 main .section.region-intro h2,
@@ -432,7 +432,7 @@ main .section.dark-green-bg {
   background-color: var(--tv-dark-green);
   color: var(--background-color);
   margin: 0;
-  padding: 48px 0;
+  padding: 32px 0;
 }
 
 main .section.dark-green-bg h1,
@@ -447,7 +447,7 @@ main .section.black-bg {
   background-color: #000;
   color: #fff;
   margin: 0;
-  padding: 48px 0;
+  padding: 32px 0;
 }
 
 main .section.black-bg h1,
@@ -471,14 +471,14 @@ main .section.black-bg a.button.secondary:any-link {
 
 @media (width >= 900px) {
   main .section.black-bg {
-    padding: 72px 0;
+    padding: 48px 0;
   }
 }
 /* Peach Callout (editorial / planning) */
 main .section.peach-bg {
   background-color: var(--tv-peach);
   margin: 0;
-  padding: 48px 0;
+  padding: 32px 0;
 }
 
 main .section.peach-bg h2 {
@@ -597,11 +597,11 @@ main .section.dark-green-bg a.button.secondary:any-link:hover {
   main .section.cream-bg,
   main .section.sage-bg,
   main .section.region-intro {
-    padding: 56px 0;
+    padding: 32px 0;
   }
 
   main .section.dark-green-bg,
   main .section.peach-bg {
-    padding: 72px 0;
+    padding: 48px 0;
   }
 }
