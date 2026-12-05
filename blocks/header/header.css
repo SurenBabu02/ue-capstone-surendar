@@ -284,3 +284,9 @@ header nav .nav-tools .cta-button a:any-link {
     font-size: var(--body-font-size-s);
   }
 }
+
+@media (width < 900px) {
+  header nav[aria-expanded='true'] .nav-tools {
+    display: none;
+  }
+}

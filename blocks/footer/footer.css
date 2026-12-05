@@ -50,3 +50,17 @@ footer .footer .columns img {
   height: auto;
   border-radius: 0;
 }
+
+/* keep the desktop multi-column footer layout on tablet */
+@media (width >= 600px) {
+  footer .footer .columns > div {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  footer .footer .columns > div > div {
+    flex: 1;
+    order: unset;
+  }
+}
