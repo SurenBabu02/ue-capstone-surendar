@@ -132,3 +132,28 @@ main .section.dark-green-bg .cards .cards-card-body,
 main .section.dark-green-bg .cards .cards-card-body :is(h1, h2, h3, h4, p, strong) {
   color: #fff;
 }
+
+/* cards stack in one column on mobile */
+@media (width < 600px) {
+  .cards > ul {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .cards > ul .cards-card-body {
+    margin: 16px;
+  }
+
+  .cards > ul .cards-card-body p {
+    font-size: var(--body-font-size-s);
+  }
+
+  .cards > ul .cards-card-body p:first-child,
+  .cards > ul .cards-card-body strong {
+    font-size: var(--body-font-size-m);
+  }
+
+  .cards > ul .cards-card-body a:any-link {
+    font-size: var(--body-font-size-s);
+  }
+}
