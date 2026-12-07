@@ -113,3 +113,22 @@
     gap: 24px;
   }
 }
+
+/* cards on dark section backgrounds */
+main .section.black-bg .cards > ul > li,
+main .section.dark-green-bg .cards > ul > li {
+  border-color: transparent;
+  background-color: rgb(255 255 255 / 25%);
+  color: #fff;
+}
+
+main .section.black-bg .cards > ul > li {
+  background-color: #404040;
+}
+
+main .section.black-bg .cards .cards-card-body,
+main .section.black-bg .cards .cards-card-body :is(h1, h2, h3, h4, p, strong),
+main .section.dark-green-bg .cards .cards-card-body,
+main .section.dark-green-bg .cards .cards-card-body :is(h1, h2, h3, h4, p, strong) {
+  color: #fff;
+}
