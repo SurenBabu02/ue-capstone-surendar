@@ -198,6 +198,74 @@
     ]
   },
   {
+    "id": "cards",
+    "fields": [
+      {
+        "component": "select",
+        "name": "classes",
+        "value": "",
+        "label": "Card Type",
+        "valueType": "string",
+        "options": [
+          {
+            "name": "Standard",
+            "value": ""
+          },
+          {
+            "name": "Detailed",
+            "value": "detailed"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "card-detailed",
+    "fields": [
+      {
+        "component": "reference",
+        "valueType": "string",
+        "name": "image",
+        "label": "Image",
+        "multi": false
+      },
+      {
+        "component": "text",
+        "name": "eyebrow",
+        "value": "",
+        "label": "Eyebrow (category / region)",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "heading",
+        "value": "",
+        "label": "Title",
+        "valueType": "string"
+      },
+      {
+        "component": "textarea",
+        "name": "description",
+        "value": "",
+        "label": "Short Description",
+        "valueType": "string"
+      },
+      {
+        "component": "aem-content",
+        "name": "link",
+        "label": "Destination Link",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "linkLabel",
+        "value": "Learn More",
+        "label": "Link Label",
+        "valueType": "string"
+      }
+    ]
+  },
+  {
     "id": "columns",
     "fields": [
       {
