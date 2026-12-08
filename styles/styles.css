@@ -440,7 +440,6 @@ main .section.region-intro {
   padding: 24px 0;
 }
 
-/* Back-to-back sage sections share one gap instead of doubling the padding */
 main .section:is(.sage-bg, .region-intro) + .section:is(.sage-bg, .region-intro) {
   padding-top: 0;
 }
