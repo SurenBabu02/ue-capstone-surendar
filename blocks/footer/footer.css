@@ -24,7 +24,7 @@ footer:has(.dark-green-bg) {
 }
 
 footer:has(.black-bg) {
-  background-color: #000;
+  background-color: var(--tv-black);
 }
 
 footer:has(.cream-bg) {
@@ -41,7 +41,7 @@ footer:has(.peach-bg) {
 
 footer:has(.dark-green-bg, .black-bg) .footer,
 footer:has(.dark-green-bg, .black-bg) .footer a:any-link {
-  color: #fff;
+  color: var(--tv-white);
 }
 
 footer .footer .columns img {

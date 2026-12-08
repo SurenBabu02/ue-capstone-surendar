@@ -8,8 +8,8 @@
 }
 
 .cards > ul > li {
-  border: 1px solid #dadada;
-  border-radius: 12px;
+  border: 1px solid var(--tv-border);
+  border-radius: var(--tv-radius);
   background-color: var(--background-color);
   overflow: hidden;
 }
@@ -32,7 +32,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  color: #c8561e;
+  color: var(--tv-accent);
   font-size: var(--body-font-size-s);
   font-weight: 600;
   text-decoration: none;
@@ -118,19 +118,19 @@
 main .section.black-bg .cards > ul > li,
 main .section.dark-green-bg .cards > ul > li {
   border-color: transparent;
-  background-color: rgb(255 255 255 / 25%);
-  color: #fff;
+  background-color: var(--tv-overlay-light);
+  color: var(--tv-white);
 }
 
 main .section.black-bg .cards > ul > li {
-  background-color: #404040;
+  background-color: var(--tv-card-dark);
 }
 
 main .section.black-bg .cards .cards-card-body,
 main .section.black-bg .cards .cards-card-body :is(h1, h2, h3, h4, p, strong),
 main .section.dark-green-bg .cards .cards-card-body,
 main .section.dark-green-bg .cards .cards-card-body :is(h1, h2, h3, h4, p, strong) {
-  color: #fff;
+  color: var(--tv-white);
 }
 
 /* cards stack in one column on mobile */

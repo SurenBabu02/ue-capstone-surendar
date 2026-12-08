@@ -33,7 +33,7 @@
 .hero .hero-buttons {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: var(--tv-gap-s);
   max-width: 1200px;
   margin: 16px auto 0;
 }
@@ -54,50 +54,50 @@
 }
 
 .hero .hero-buttons a.button.orange:any-link {
-  border-color: #c8561e;
-  background-color: #c8561e;
-  color: #fff;
+  border-color: var(--tv-accent);
+  background-color: var(--tv-accent);
+  color: var(--tv-white);
 }
 
 .hero .hero-buttons a.button.orange:any-link:hover,
 .hero .hero-buttons a.button.orange:any-link:focus-visible {
-  border-color: #a94216;
-  background-color: #a94216;
+  border-color: var(--tv-accent-hover);
+  background-color: var(--tv-accent-hover);
 }
 
 .hero .hero-buttons a.button.outline:any-link {
-  border-color: #fff;
-  background-color: rgb(0 0 0 / 20%);
-  color: #fff;
+  border-color: var(--tv-white);
+  background-color: var(--tv-overlay-dark);
+  color: var(--tv-white);
 }
 
 .hero .hero-buttons a.button.outline:any-link:hover,
 .hero .hero-buttons a.button.outline:any-link:focus-visible {
-  background-color: #fff;
-  color: #1f3d2f;
+  background-color: var(--tv-white);
+  color: var(--tv-dark-green);
 }
 
 .hero .hero-buttons a.button.dark-green:any-link {
-  border-color: #1f3d2f;
-  background-color: #1f3d2f;
-  color: #fff;
+  border-color: var(--tv-dark-green);
+  background-color: var(--tv-dark-green);
+  color: var(--tv-white);
 }
 
 .hero .hero-buttons a.button.dark-green:any-link:hover,
 .hero .hero-buttons a.button.dark-green:any-link:focus-visible {
-  border-color: #162c21;
-  background-color: #162c21;
+  border-color: var(--tv-dark-green-hover);
+  background-color: var(--tv-dark-green-hover);
 }
 
 .hero .hero-buttons a.button.white:any-link {
-  border-color: #fff;
-  background-color: #fff;
-  color: #1f3d2f;
+  border-color: var(--tv-white);
+  background-color: var(--tv-white);
+  color: var(--tv-dark-green);
 }
 
 .hero .hero-buttons a.button.white:any-link:hover,
 .hero .hero-buttons a.button.white:any-link:focus-visible {
-  background-color: rgb(255 255 255 / 85%);
+  background-color: var(--tv-white-soft);
 }
 @media (width >= 900px) {
   .hero {
@@ -112,7 +112,7 @@
 }
 
 .hero > div:nth-child(2) p {
-  color: #f4a261;
+  color: var(--tv-peach);
   font-weight: 500;
   letter-spacing: 0.08em;
 }

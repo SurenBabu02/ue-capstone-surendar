@@ -4,7 +4,7 @@
   align-items: center;
   justify-content: center;
   max-width: 100%;
-  margin: 12px 0;
+  margin: var(--tv-gap-s) 0;
   border: 2px solid var(--text-color);
   border-radius: 2.4em;
   padding: 0.5em 1.2em;
@@ -23,25 +23,25 @@
 }
 
 .cta-button.orange a:any-link {
-  border-color: #c8561e;
-  background-color: #c8561e;
+  border-color: var(--tv-accent);
+  background-color: var(--tv-accent);
 }
 
 .cta-button.orange a:any-link:hover,
 .cta-button.orange a:any-link:focus-visible {
-  border-color: #a94216;
-  background-color: #a94216;
+  border-color: var(--tv-accent-hover);
+  background-color: var(--tv-accent-hover);
 }
 
 .cta-button.dark-green a:any-link {
-  border-color: #1f3d2f;
-  background-color: #1f3d2f;
+  border-color: var(--tv-dark-green);
+  background-color: var(--tv-dark-green);
 }
 
 .cta-button.dark-green a:any-link:hover,
 .cta-button.dark-green a:any-link:focus-visible {
-  border-color: #2e5944;
-  background-color: #2e5944;
+  border-color: var(--tv-dark-green-light);
+  background-color: var(--tv-dark-green-light);
 }
 
 .cta-button.outline a:any-link {

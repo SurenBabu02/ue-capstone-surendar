@@ -5,7 +5,7 @@
 
 .columns img {
   width: 100%;
-  border-radius: 12px;
+  border-radius: var(--tv-radius);
 }
 
 .columns > div > div {
