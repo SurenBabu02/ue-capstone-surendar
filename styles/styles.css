@@ -444,6 +444,10 @@ main .section:is(.sage-bg, .region-intro) + .section:is(.sage-bg, .region-intro)
   padding-top: 0;
 }
 
+main .section:is(.black-bg, .dark-green-bg, .cream-bg) .default-content-wrapper > :first-child {
+  margin-top: 0;
+}
+
 main .section.region-intro h2,
 main .section.sage-bg h2 {
   margin-top: 0;
@@ -494,7 +498,7 @@ main .section.black-bg a.button.secondary:any-link {
 
 @media (width >= 900px) {
   main .section.black-bg {
-    padding: 48px 0;
+    padding: 32px 0;
   }
 }
 /* Peach Callout (editorial / planning) */
@@ -625,7 +629,7 @@ main .section.dark-green-bg a.button.secondary:any-link:hover {
 
   main .section.dark-green-bg,
   main .section.peach-bg {
-    padding: 48px 0;
+    padding: 32px 0;
   }
 }
 
