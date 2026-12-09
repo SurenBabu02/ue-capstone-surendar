@@ -19,6 +19,31 @@
   --link-color: #3b63fb;
   --link-hover-color: #1d3ecf;
 
+  /* TravelVista palette */
+  --tv-cream: #f7f3ea;
+  --tv-sage: #e3e9df;
+  --tv-dark-green: #1f3d2f;
+  --tv-dark-green-hover: #162c21;
+  --tv-dark-green-light: #2e5944;
+  --tv-peach: #f4a261;
+  --tv-accent: #a94216;
+  --tv-accent-hover: #8a3411;
+  --tv-orange-bg: #ea9943;
+  --tv-yellow-bg: #f5f53a;
+  --tv-black: #000;
+  --tv-white: #fff;
+  --tv-card-dark: #404040;
+  --tv-border: #dadada;
+
+  /* TravelVista overlays */
+  --tv-overlay-dark: rgb(0 0 0 / 20%);
+  --tv-overlay-light: rgb(255 255 255 / 25%);
+  --tv-white-soft: rgb(255 255 255 / 85%);
+
+  /* TravelVista shape and spacing */
+  --tv-radius: 12px;
+  --tv-gap-s: 12px;
+
   /* fonts */
   --body-font-family: roboto, roboto-fallback, sans-serif;
   --heading-font-family: roboto-condensed, roboto-condensed-fallback, sans-serif;
@@ -397,33 +422,7 @@ main .section.gray-bg {
   padding: 32px 0;
 }
 
-/* TravelVista design tokens */
-:root {
-  /* palette */
-  --tv-cream: #f7f3ea;
-  --tv-sage: #e3e9df;
-  --tv-dark-green: #1f3d2f;
-  --tv-dark-green-hover: #162c21;
-  --tv-dark-green-light: #2e5944;
-  --tv-peach: #f4a261;
-  --tv-accent: #a94216;
-  --tv-accent-hover: #8a3411;
-  --tv-orange-bg: #ea9943;
-  --tv-yellow-bg: #f5f53a;
-  --tv-black: #000;
-  --tv-white: #fff;
-  --tv-card-dark: #404040;
-  --tv-border: #dadada;
-
-  /* overlays */
-  --tv-overlay-dark: rgb(0 0 0 / 20%);
-  --tv-overlay-light: rgb(255 255 255 / 25%);
-  --tv-white-soft: rgb(255 255 255 / 85%);
-
-  /* shape and spacing */
-  --tv-radius: 12px;
-  --tv-gap-s: 12px;
-}
+/* TravelVista design tokens live in the first :root block at the top of this file */
 
 /* Cream Background (feature / columns section) */
 main .section.cream-bg {
@@ -501,6 +500,7 @@ main .section.black-bg a.button.secondary:any-link {
     padding: 32px 0;
   }
 }
+
 /* Peach Callout (editorial / planning) */
 main .section.peach-bg {
   background-color: var(--tv-peach);
@@ -542,6 +542,7 @@ main .section.sage-bg .default-content-wrapper > p:last-child,
 main .section.region-intro .default-content-wrapper > p:last-child {
   margin: 0 0 6px;
 }
+
 /* "View All" links in region sections */
 main .section.sage-bg .default-content-wrapper a:any-link,
 main .section.region-intro .default-content-wrapper a:any-link {
@@ -563,6 +564,7 @@ main .section.sage-bg .default-content-wrapper a:any-link:hover,
 main .section.region-intro .default-content-wrapper a:any-link:hover {
   text-decoration: underline;
 }
+
 /* Buttons follow the section style: Primary = filled, Secondary = outlined */
 main .section.cream-bg a.button.primary:any-link,
 main .section.sage-bg a.button.primary:any-link,
@@ -573,18 +575,18 @@ main .section.dark-green-bg a.button.primary:any-link {
   color: var(--tv-white);
 }
 
+main .section.peach-bg a.button.primary:any-link {
+  border-color: var(--tv-dark-green);
+  background-color: var(--tv-dark-green);
+  color: var(--tv-white);
+}
+
 main .section.cream-bg a.button.primary:any-link:hover,
 main .section.sage-bg a.button.primary:any-link:hover,
 main .section.region-intro a.button.primary:any-link:hover,
 main .section.dark-green-bg a.button.primary:any-link:hover {
   border-color: var(--tv-accent-hover);
   background-color: var(--tv-accent-hover);
-}
-
-main .section.peach-bg a.button.primary:any-link {
-  border-color: var(--tv-dark-green);
-  background-color: var(--tv-dark-green);
-  color: var(--tv-white);
 }
 
 main .section.peach-bg a.button.primary:any-link:hover {
@@ -601,17 +603,17 @@ main .section.peach-bg a.button.secondary:any-link {
   color: var(--tv-dark-green);
 }
 
+main .section.dark-green-bg a.button.secondary:any-link {
+  border-color: var(--tv-white);
+  background-color: transparent;
+  color: var(--tv-white);
+}
+
 main .section.cream-bg a.button.secondary:any-link:hover,
 main .section.sage-bg a.button.secondary:any-link:hover,
 main .section.region-intro a.button.secondary:any-link:hover,
 main .section.peach-bg a.button.secondary:any-link:hover {
   background-color: var(--tv-dark-green);
-  color: var(--tv-white);
-}
-
-main .section.dark-green-bg a.button.secondary:any-link {
-  border-color: var(--tv-white);
-  background-color: transparent;
   color: var(--tv-white);
 }
 

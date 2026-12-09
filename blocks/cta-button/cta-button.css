@@ -27,27 +27,27 @@
   background-color: var(--tv-accent);
 }
 
-.cta-button.orange a:any-link:hover,
-.cta-button.orange a:any-link:focus-visible {
-  border-color: var(--tv-accent-hover);
-  background-color: var(--tv-accent-hover);
-}
-
 .cta-button.dark-green a:any-link {
   border-color: var(--tv-dark-green);
   background-color: var(--tv-dark-green);
-}
-
-.cta-button.dark-green a:any-link:hover,
-.cta-button.dark-green a:any-link:focus-visible {
-  border-color: var(--tv-dark-green-light);
-  background-color: var(--tv-dark-green-light);
 }
 
 .cta-button.outline a:any-link {
   border-color: currentcolor;
   background-color: transparent;
   color: var(--text-color);
+}
+
+.cta-button.orange a:any-link:hover,
+.cta-button.orange a:any-link:focus-visible {
+  border-color: var(--tv-accent-hover);
+  background-color: var(--tv-accent-hover);
+}
+
+.cta-button.dark-green a:any-link:hover,
+.cta-button.dark-green a:any-link:focus-visible {
+  border-color: var(--tv-dark-green-light);
+  background-color: var(--tv-dark-green-light);
 }
 
 .cta-button.outline a:any-link:hover,
