@@ -110,6 +110,18 @@ export function decorateButtons(main) {
 }
 
 /**
+ * Opens links ending in #_blank in a new tab.
+ * @param {Element} main The main element
+ */
+export function decorateNewTabLinks(main) {
+  main.querySelectorAll('a[href$="#_blank"]').forEach((a) => {
+    a.href = a.href.replace(/#_blank$/, '');
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+  });
+}
+
+/**
  * Decorates the main element.
  * @param {Element} main The main element
  */
@@ -120,6 +132,7 @@ export function decorateMain(main) {
   decorateSections(main);
   decorateBlocks(main);
   decorateButtons(main);
+  decorateNewTabLinks(main);
 }
 
 /**
