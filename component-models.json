@@ -169,7 +169,10 @@
             "name": "Dark Green Background",
             "value": "dark-green-bg"
           },
-            { "name": "Black Background", "value": "black-bg" },
+          {
+            "name": "Black Background",
+            "value": "black-bg"
+          },
           {
             "name": "Peach Callout",
             "value": "peach-bg"
@@ -353,8 +356,8 @@
       {
         "component": "text",
         "name": "eyebrow",
-        "value": "",
         "label": "Eyebrow Text",
+        "value": "",
         "valueType": "string"
       },
       {
@@ -371,7 +374,7 @@
         "label": "Description",
         "valueType": "string"
       },
-       {
+      {
         "component": "text",
         "name": "buttonOneLabel",
         "value": "",
@@ -406,10 +409,22 @@
         "label": "Button One Style",
         "valueType": "string",
         "options": [
-          { "name": "Orange", "value": "orange" },
-          { "name": "Outline", "value": "outline" },
-          { "name": "Dark Green", "value": "dark-green" },
-          { "name": "White", "value": "white" }
+          {
+            "name": "Orange",
+            "value": "orange"
+          },
+          {
+            "name": "Outline",
+            "value": "outline"
+          },
+          {
+            "name": "Dark Green",
+            "value": "dark-green"
+          },
+          {
+            "name": "White",
+            "value": "white"
+          }
         ]
       },
       {
@@ -419,10 +434,22 @@
         "label": "Button Two Style",
         "valueType": "string",
         "options": [
-          { "name": "Orange", "value": "orange" },
-          { "name": "Outline", "value": "outline" },
-          { "name": "Dark Green", "value": "dark-green" },
-          { "name": "White", "value": "white" }
+          {
+            "name": "Orange",
+            "value": "orange"
+          },
+          {
+            "name": "Outline",
+            "value": "outline"
+          },
+          {
+            "name": "Dark Green",
+            "value": "dark-green"
+          },
+          {
+            "name": "White",
+            "value": "white"
+          }
         ]
       }
     ]
