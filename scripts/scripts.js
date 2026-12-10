@@ -120,6 +120,7 @@ export function decorateMain(main) {
   decorateSections(main);
   decorateBlocks(main);
   decorateButtons(main);
+  decorateNewTabLinks(main);
 }
 
 /**
@@ -183,3 +184,12 @@ async function loadPage() {
 }
 
 loadPage();
+
+export function decorateNewTabLinks(main) {
+  main.querySelectorAll('a[href$="#_blank"]').forEach((a) => {
+    a.href = a.href.replace(/#_blank$/, '');
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+  });
+}
+ 
